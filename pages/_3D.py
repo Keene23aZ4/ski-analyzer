@@ -40,7 +40,7 @@ except:
 
 # --- Page Setup ---
 st.set_page_config(page_title="3D Plot Avatar", layout="centered")
-st.title("3D Motion Analysis (β)")
+st.title("3D Motion Visualization (β)")
 uploaded = st.file_uploader("Upload your video", type=["mp4", "mov"])
 
 if uploaded:
